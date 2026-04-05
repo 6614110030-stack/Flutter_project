@@ -1,0 +1,15 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Environment
+.env
+
+# IDEs
+.idea/
+.vscode/
+
+# Others
+*.iml
